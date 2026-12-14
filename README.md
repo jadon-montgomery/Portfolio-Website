@@ -1,4 +1,4 @@
-# Jay-Dev Porfolio
+# Jay-Dev Portfolio
 
 This website is the central hub for all of my projects, blogs, and future endeavors. It’s also a great opportunity for me to refresh and strengthen my web development skills.
 While it's still in its early stages, I plan to enhance it with many new features and effects over time, while significantly improving my knowledge of JavaScript along the way. 
