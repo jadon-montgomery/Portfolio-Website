@@ -4,15 +4,31 @@ import { motion } from "framer-motion";
 import { fadeIn } from "../../AnimationStates";
 
 const Skills = () => {
+  let hideTextBorder = window.scrollY > 2000;
+  const [hideSkillsHeading, setHideSkillsHeading] = React.useState(false);
+
+  window.addEventListener("scroll", () => {
+    hideTextBorder = window.scrollY < 2000;
+    if (hideTextBorder) {
+      setHideSkillsHeading(true);
+    } else {
+      setHideSkillsHeading(false);
+    }
+
+    // console.log(window.scrollY, hideTextBorder);
+  });
   return (
     <div
       id="skills"
-      className="flex relative overflow-hidden flex-col justify-center items-center bg-home-bg-primary "
+      className="z-10 flex relative overflow-hidden flex-col pattern-dots justify-center items-center  "
     >
-      <h1 className="pt-16 lg:pb-4 md:text-start text-center md:tracking-wider font-primary text-9xl sm:text-5xl! w-[12ch] font-black! z-1">
+      <h1 className=" pt-16 lg:pb-4 md:text-start text-center md:tracking-wider font-primary text-9xl sm:text-5xl! w-[12ch] font-black! z-1">
         My Skills
       </h1>
-      <h1 className="absolute -translate-y-30 translate-x-40  xl:block hidden left-1/2 text-[18rem]! text-home-bg-secondary/80!">
+      <h1
+        id="skills-heading"
+        className={`${hideSkillsHeading ? "hidden!" : "block"} absolute translate-y-100 translate-x-40 top-0 xl:block xl:fixed hidden left-1/2 text-[24rem]! text-home-bg-secondary/80!`}
+      >
         SKILLS
       </h1>
       <motion.div

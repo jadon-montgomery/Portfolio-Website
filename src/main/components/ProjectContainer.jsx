@@ -15,10 +15,10 @@ const ProjectContainer = ({
   const [onClick, setOnClick] = useState(false);
 
   return (
-    <Tilt perspective={1500}>
+    <Tilt perspective={2000}>
       <button
         onClick={() => (window.location.href = btnUrl)}
-        className={`${extraClassNames} container hover:cursor-pointer relative h-48 lg:h-96 w-full overflow-hidden rounded-2xl`}
+        className={`${extraClassNames} container  hover:cursor-pointer relative h-48 lg:h-96 w-full overflow-hidden rounded-2xl`}
       >
         <motion.div
           variants={fadeIn(0)}

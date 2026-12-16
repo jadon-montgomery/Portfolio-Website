@@ -29,7 +29,10 @@ const AboutMe = () => {
     window.addEventListener("scroll", handleScroll);
   }, []);
   return (
-    <div id="aboutMe" className="bg-home-bg-secondary bg-cover z-5 w-full">
+    <div
+      id="aboutMe"
+      className="relative bg-home-bg-secondary bg-cover z-40 w-full h-screen"
+    >
       <h1 className="absolute -translate-y-20 xl:block hidden left-0 text-[18rem]! text-home-bg-primary/80! z-1">
         ABOUT
       </h1>

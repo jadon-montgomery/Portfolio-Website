@@ -24,10 +24,10 @@ const Hero = () => {
   let subtitleCursor = 0;
 
   useEffect(() => {
-    setLargeScreen(window.innerWidth >= 1024);
+    // setLargeScreen(window.innerWidth >= 1024);
 
     if (!(window.innerWidth >= 1024)) {
-      setIsAnimating(true);
+      // setIsAnimating(true);
     }
   });
 
@@ -39,7 +39,7 @@ const Hero = () => {
     step: 1,
   });
   const beginIntroAnimation = () => {
-    setIsAnimating(true);
+    //setIsAnimating(true);
   };
 
   const enableSubtitle = () => {
@@ -100,10 +100,10 @@ const Hero = () => {
         loop
         playsInline
         muted
-        className="object-cover w-full h-full absolute z-0"
+        className="object-cover w-full h-screen absolute z-1"
         src="/JDevHomePreview.mp4"
       />
-      <div className="z-0 w-screen h-screen absolute bg-linear-to-b   from-home-bg-primary/70 via-home-bg-primary/30 to-home-bg-primary" />
+      <div className="z-2 w-screen h-screen absolute bg-linear-to-b   from-home-bg-primary/70 via-home-bg-primary/30 to-home-bg-primary" />
       <NavigationTracker cursor={cursor} className="" />
 
       <div className="flex relative flex-col justify-center items-center z-20">
