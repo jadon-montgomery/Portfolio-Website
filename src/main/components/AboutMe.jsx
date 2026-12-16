@@ -33,7 +33,7 @@ const AboutMe = () => {
       id="aboutMe"
       className="relative bg-home-bg-secondary bg-cover z-40 w-full h-screen"
     >
-      <h1 className="absolute -translate-y-20 xl:block hidden left-0 text-[18rem]! text-home-bg-primary/80! z-1">
+      <h1 className="absolute -translate-y-20 xl:block hidden left-0 text-[18rem]! text-home-text-tertiary! z-1">
         ABOUT
       </h1>
 
@@ -59,7 +59,7 @@ const AboutMe = () => {
             >
               <h1
                 ref={ref}
-                className="text-white font-primary text-3xl xl:text-7xl sm:!text-5xl text-center font-bold w-[12ch] sm:w-[24ch]"
+                className="text-white font-tertiary text-3xl xl:text-7xl tracking-wider sm:!text-5xl text-center font-bold w-[12ch] sm:w-[24ch]"
               ></h1>
             </motion.div>
 

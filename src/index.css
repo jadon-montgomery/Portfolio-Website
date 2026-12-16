@@ -2,6 +2,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
 
 @theme {
@@ -10,6 +11,9 @@
 
 @theme {
   --font-secondary: "Inter", "sans-serif";
+}
+@theme {
+  --font-tertiary: "Roboto", "sans-serif";
 }
 
 * {
@@ -92,15 +96,13 @@ p {
 
 @theme {
   --color-purity: #fdfdfd;
-  --color-home-bg-primary: #110e17;
-  --color-home-bg-secondary: #251d30;
-  --color-home-text-primary: #a59eb4;
-  --color-home-accent-primary: #9f6bff;
-  --color-home-bg-dots: color-mix(
-    in srgb,
-    var(--color-home-accent-primary) 50%,
-    black
-  );
+  --color-home-bg-primary: #02081f;
+  --color-home-bg-secondary: #0a1429;
+  --color-home-text-primary: #ffffff;
+  --color-home-text-secondary: #161f45;
+  --color-home-text-tertiary: #1e2a4d;
+  --color-home-accent-primary: #57bdfa;
+  --color-home-bg-dots: color-mix(in srgb, #243168 90%, black);
 }
 
 @layer base {

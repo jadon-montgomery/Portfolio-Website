@@ -14,8 +14,8 @@ const CallToActionButton = ({ initialText }) => {
     >
       <a
         target="_self"
-        href="mailto:jayemissary@gmail.com"
-        className="text-sm main-cta-btn border-white border-2 ease-out  hover:scale-[105%] hover:shadow-[0_0_20px_#7c3fff] py-4 px-6 inline-block relative  hover:bg-white hover:!text-home-accent-primary transition z-3 "
+        href="mailto:jaydevhq@gmail.com"
+        className="text-sm main-cta-btn border-white border-2 ease-out  hover:scale-[105%] hover:shadow-[0_0_20px_var(--color-home-accent-primary)] py-4 px-6 inline-block relative  hover:bg-white hover:!text-home-accent-primary transition z-3 "
       >
         {btnText}
       </a>
