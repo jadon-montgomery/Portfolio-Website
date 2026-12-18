@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { fadeIn } from "../../../animationVariants";
 
 const Stack = () => {
-  const [hideStackHeading, setHideStackHeading] = React.useState(false);
+  const [hideStackHeading, setHideStackHeading] = React.useState(true);
 
   window.addEventListener("scroll", () => {
     const isPastScrollThreshold = window.scrollY >= 2000;

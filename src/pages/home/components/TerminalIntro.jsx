@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { useScramble } from "use-scramble";
 
-const TerminalIntro = ({ onIntroComplete, isLargeScreen }) => {
+const TerminalIntro = ({ onIntroComplete, isLargeScreen, isIntroFinished }) => {
   const [shouldLockScroll, setShouldLockScroll] = useState(true);
   useEffect(() => {
     if (shouldLockScroll && isLargeScreen) {
@@ -20,7 +20,9 @@ const TerminalIntro = ({ onIntroComplete, isLargeScreen }) => {
     speed: 1,
   });
   return (
-    <div className="hidden p-16 relative -translate-y-32  scale-70  xl:mr-64 lg:flex justify-center items-center z-20  mb-12 gap-6">
+    <div
+      className={`${isIntroFinished ? "z-20" : "z-70"} hidden p-16 relative -translate-y-32  scale-70  xl:mr-64 lg:flex justify-center items-center  mb-12 gap-6`}
+    >
       <div className="flex-col flex gap-2 justify-center items-center ">
         <p
           ref={bioScrambleRef}

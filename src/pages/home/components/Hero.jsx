@@ -19,13 +19,14 @@ const Hero = () => {
 
   const subtitleList = ["Full-Stack Developer", "Content Creator"];
   const [isAnimating, setIsAnimating] = useState(false);
+  const [isIntroFinished, setIsIntroFinished] = useState(false);
   let subtitleCursor = 0;
 
   useEffect(() => {
-    // setIsLargeScreen(window.innerWidth >= 1024);
+    setIsLargeScreen(window.innerWidth >= 1024);
 
     if (!(window.innerWidth >= 1024)) {
-      // setIsAnimating(true);
+      setIsAnimating(true);
     }
   });
 
@@ -37,7 +38,7 @@ const Hero = () => {
     step: 1,
   });
   const beginIntroAnimation = () => {
-    //setIsAnimating(true);
+    setIsAnimating(true);
   };
 
   const enableSubtitle = () => {
@@ -81,8 +82,11 @@ const Hero = () => {
   });
   return (
     <div className="relative overflow-hidden">
+      <NavigationTracker activeIndex={activeSection} />
+      {/* Intro overlay: sits above the header (z-50) and nav tracker (z-50); only the terminal (z-70) is above it */}
       <div
-        className={`${isAnimating ? "opacity-0 absolute" : "opacity-100 fixed"} ${!isLargeScreen ? "hidden" : ""} z-10 transition duration-3000 bg-black w-screen h-screen`}
+        onTransitionEnd={() => isAnimating && setIsIntroFinished(true)}
+        className={`${isAnimating ? "opacity-0 absolute pointer-events-none" : "opacity-100 fixed"} ${!isLargeScreen ? "hidden" : ""} z-60 transition duration-3000 bg-black w-screen h-screen`}
       />
 
       <video
@@ -94,17 +98,18 @@ const Hero = () => {
         src="/JDevHomePreview.mp4"
       />
       <div className="z-2 w-screen h-screen absolute bg-linear-to-b   from-home-bg-primary/70 via-home-bg-primary/30 to-home-bg-primary" />
-      <NavigationTracker activeIndex={activeSection} />
 
-      <div className="flex relative flex-col justify-center items-center z-20">
+      {/* No z-index here on purpose: a z-index would trap the terminal below the intro overlay */}
+      <div className="flex relative flex-col justify-center items-center">
         <Section className=" flex justify-center items-center w-screen h-screen">
           <div className="justify-center absolute bottom-0 mb-12 flex w-full h-full  lg:h-2/12 items-center">
             <TerminalIntro
               onIntroComplete={beginIntroAnimation}
               isLargeScreen={isLargeScreen}
+              isIntroFinished={isIntroFinished}
             />
             <div className="lg:w-2/4 hidden h-full" />
-            <div className="flex flex-col justify-center items-center lg:w-1/2  ">
+            <div className="relative z-20 flex flex-col justify-center items-center lg:w-1/2  ">
               <div className="flex flex-col items-center justify-center gap-2">
                 <motion.div
                   variants={fadeIn(fadeInModerateDelay, "up")}
