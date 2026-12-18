@@ -53,10 +53,14 @@ const Header = () => {
         className={`${smallScreen ? "" : "hidden"} w-full flex  lg:justify-center items-center`}
       >
         <a
-          className={`${openNavigation ? "hidden" : ""} lg:block ease-out transition hover:scale-[110%]  mx-6 w-full  lg:w-[10%] p-6`}
+          className={`${openNavigation ? "hidden" : ""} lg:block ease-out transition  mx-6 w-full  p-6`}
           href="#"
         >
-          <img src="/JayDevLogo.png" className="w-[25%]" alt="JayDev" />
+          <img
+            src="/JayDevLogo.png"
+            className="object-cover hover:scale-[110%] "
+            alt="JayDev"
+          />
         </a>
 
         <button className="lg:hidden w-[8%] m-6" onClick={toggleNavigation}>
@@ -71,10 +75,14 @@ const Header = () => {
       >
         <div className="w-full h-fit flex justify-start items-center">
           <a
-            className={`${openNavigation ? "hidden" : ""}  transition hover:scale-[110%] mx-4 lg:mx-6 p-5 m-2`}
+            className={`${openNavigation ? "hidden" : ""}  transition  m-4 ml-12`}
             href="#"
           >
-            <img src="/JayDevLogo.png" className="lg:w-[25%]" alt="JayDev" />
+            <img
+              src="/JayDevLogo.png"
+              className="hover:scale-[110%] transition lg:w-[20%]"
+              alt="JayDev"
+            />
           </a>
         </div>
         {homeNavigation.map((item) => (
@@ -82,12 +90,12 @@ const Header = () => {
             key={item.id}
             href={item.url}
             onClick={handleClick}
-            className={`block font-tertiary tracking-widest relative font-code lg:text-[.8rem] uppercase
+            className={`block font-tertiary tracking-widest relative font-code lg:text-[.7rem] uppercase
             text-neutral-100  hover:text-home-accent-primary  transition-colors
               px-6 py-6 
               md:py-8 lg:-mr-0.25
               lg:font-semibold' 
-              lg:leading-5 xl:px-12
+              lg:leading-5 xl:px-8
               }`}
           >
             {item.title}

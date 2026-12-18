@@ -60,10 +60,12 @@ h1 {
 }
 .arrow-left {
   left: 1rem;
+  @apply hover:text-home-accent-primary;
 }
 
 .arrow-right {
   right: 1rem;
+  @apply hover:text-home-accent-primary;
 }
 
 .indicator {
@@ -89,7 +91,7 @@ h1 {
   @apply left-0 top-0 h-full absolute bg-white w-[50%];
 }
 .progress-circle .progress-caption {
-  @apply absolute font-primary font-extralight text-2xl top-8 text-home-text-primary;
+  @apply absolute font-primary font-extralight text-[1rem] top-8 text-home-text-primary;
 }
 
 .progress-circle {

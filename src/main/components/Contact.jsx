@@ -11,7 +11,7 @@ const CallToAction = () => {
       <div className="w-[80%] h-[40%] object-contain z-1 flex flex-col justify-center gap-6 items-center">
         <div className="w-[30ch] sm:w-[50ch] !md:w-1/2 flex  justify-center  items-center">
           <div className="flex flex-col justify-center items-center gap-6">
-            <h1 className="text-center md:text-left !text-5xl text-white font-bold! font-tertiary">
+            <h1 className="text-center md:text-left !text-[3rem] text-white font-bold! font-tertiary">
               Let's connect!
             </h1>
             <p className="text-center">

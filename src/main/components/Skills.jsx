@@ -22,12 +22,12 @@ const Skills = () => {
       id="skills"
       className="z-10 flex relative overflow-hidden flex-col pattern-dots justify-center items-center  "
     >
-      <h1 className=" pt-16 lg:pb-4 md:text-start text-center md:tracking-wider font-tertiary text-9xl sm:text-5xl! w-[12ch] font-extralight! z-1">
-        My Skills
+      <h1 className=" pt-16 text-center md:tracking-wider font-tertiary text-9xl sm:text-5xl! w-[16ch] font-extralight! z-1">
+        My Tech Stack
       </h1>
       <h1
         id="skills-heading"
-        className={`${hideSkillsHeading ? "hidden!" : "block"} absolute translate-y-100 translate-x-40 top-0 xl:block xl:fixed hidden left-1/2 text-[24rem]! text-home-text-secondary/80!`}
+        className={`${hideSkillsHeading ? "hidden!" : "block"} absolute translate-y-20 translate-x-40 top-0 xl:block xl:fixed hidden left-1/2 text-[24rem]! text-home-text-secondary/80!`}
       >
         Stack
       </h1>
@@ -38,7 +38,7 @@ const Skills = () => {
         viewport={{ once: true, amount: 0 }}
         className="z-10"
       >
-        <div className="flex justify-center items-center h-fit scale-90 pt-2 pb-24">
+        <div className="flex justify-center items-center h-fit scale-65 pt-2 pb-24">
           <div className=" mt-2 mb-16 flex flex-col md:grid md:grid-cols-6 md:grid-rows-2 justify-center items-center h-fit md:gap-16 gap-16 xl:gap-32">
             <SkillContainer
               sourceLink="https://isocpp.org/"

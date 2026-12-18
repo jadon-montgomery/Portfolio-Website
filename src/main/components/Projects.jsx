@@ -21,7 +21,7 @@ const Projects = () => {
   return (
     <div
       id="projects"
-      className=" relative overflow-hidden z-0 flex flex-col h-fit items-center justify-center pt-16 bg-cover"
+      className=" relative z-0 flex flex-col h-fit items-center justify-center pt-16 bg-cover"
     >
       <h1 className="text-home-text-primary mt-16 text-center xl:text-start md:tracking-normal font-Tertiary text-9xl w-[16ch] md:w-fit md:text-5xl font-extralight! z-10">
         What I've been working on lately...
@@ -38,7 +38,7 @@ const Projects = () => {
         whileInView={"show"}
         initial="hidden"
         viewport={{ once: true, amount: 0 }}
-        className="mt-24 mb-24 no-scrollbar w-full overflow-y-scroll w-screen h-[50rem] lg:px-48 "
+        className="mt-24 mb-24 no-scrollbar w-full h-fit lg:px-48 "
       >
         <div className="w-full h-fit flex flex-col  xl:grid xl:grid-cols-2 xl:grid-rows-2 justify-center xl:items-center gap-6 lg:gap-16">
           <ProjectContainer

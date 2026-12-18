@@ -7,7 +7,7 @@ const NavigationTracker = ({ cursor }) => {
       className={`hidden z-50 scale-[80%] lg:flex fixed top-0 right-0 w-fit h-screen items-center justify-center`}
     >
       <div
-        className={` flex items-center justify-center w-full hover:opacity-30 z-2 h-[60%]`}
+        className={`-translate-y-4 flex items-center justify-center w-full hover:opacity-30 z-2 h-[65%]`}
       >
         <div className={`w-0.5 h-full bg-white z-1`}></div>
         <div

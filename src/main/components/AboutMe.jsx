@@ -82,7 +82,7 @@ const AboutMe = () => {
             {/* <!-- Carousel and AboutMe Text --> */}
             <Section
               id="aboutMe"
-              className="xl:gap-24 flex justify-center min-h-fit! items-center w-full md:w-[90%] xl:w-[90%] z-5"
+              className="xl:gap flex justify-center min-h-fit! items-center w-full md:w-[90%] xl:w-[90%] z-5"
             >
               <div className="xl:block hidden w-full h-[50%]">
                 <AboutMeCarousel
