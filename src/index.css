@@ -81,6 +81,23 @@ h1 {
 .glow-accent {
   box-shadow: 0 0 60px #15eadc;
 }
+
+.progress-container {
+  @apply flex bg-gray-400 h-[2px] justify-between relative w-full;
+}
+.progress {
+  @apply left-0 top-0 h-full absolute bg-white w-[50%];
+}
+.progress-circle .progress-caption {
+  @apply absolute font-primary font-extralight text-2xl top-8 text-home-text-primary;
+}
+
+.progress-circle {
+  @apply bg-gray-400 -translate-y-[50%] rounded-[50%] w-[20px] h-[20px] flex justify-center items-center transition;
+}
+.progress-circle.active {
+  @apply bg-home-accent-primary shadow-[0_0_10px_var(--color-home-accent-primary)] scale-[120%];
+}
 h2 {
   font-weight: bold;
   @apply lg:text-2xl;
@@ -102,7 +119,7 @@ p {
   --color-home-text-secondary: #161f45;
   --color-home-text-tertiary: #1e2a4d;
   --color-home-accent-primary: #57bdfa;
-  --color-home-bg-dots: color-mix(in srgb, #243168 90%, black);
+  --color-home-bg-dots: color-mix(in srgb, #243168 85%, black);
 }
 
 @layer base {

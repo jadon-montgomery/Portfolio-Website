@@ -32,7 +32,7 @@ const ProjectContainer = ({
             src={source}
             alt={altText}
           />
-          <div className="w-full absolute inset-0 bg-linear-to-tr from-black to-transparent from-10% to-70% hover:bg-home-accent-primary/50 bg-transparent transition opacity-90">
+          <div className="w-full absolute inset-0 bg-linear-to-tr from-black to-transparent from-10% to-70% hover:bg-home-accent-primary/20 bg-transparent transition opacity-90">
             <div className="flex flex-col justify-end items-start w-full h-full gap-2 pb-8 mx-6">
               <motion.div
                 variants={fadeIn(0.5, "up", 1.2)}

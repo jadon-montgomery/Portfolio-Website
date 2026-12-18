@@ -4,16 +4,47 @@ import SkillContainer from "./SkillContainer";
 import { motion } from "framer-motion";
 import { fadeIn } from "../../AnimationStates";
 import { useScramble } from "use-scramble";
-import Carousel from "./Carousel";
-import { slides } from "../../constants/aboutMeCarouselData.json";
+import AboutMeCarousel from "./AboutMeCarousel";
+import AboutMeProgressBar from "./AboutMeProgressBar";
+import { createContext } from "react";
+import AboutMeContext from "./AboutMeContext";
+import {
+  slides,
+  aboutMeText,
+  aboutMeCaptions,
+} from "../../constants/aboutMeData.json";
 
 const AboutMe = () => {
+  const [carouselCursor, setCarouselCursor] = useState(0);
+  const [carouselCursorPrev, setCarouselCursorPrev] = useState(0);
   const [bioText, setBioText] = useState("");
   const { ref } = useScramble({
     overflow: false,
-    text: bioText,
-    speed: 0.5,
+    text: aboutMeCaptions[carouselCursor],
+    speed: 0.8,
   });
+
+  function nextSlide() {
+    if (carouselCursor < slides.length - 1) {
+      setCarouselCursorPrev(carouselCursor);
+      setCarouselCursor(carouselCursor + 1);
+    } else {
+      setCarouselCursorPrev(-1);
+      setCarouselCursor(0);
+      setBioText(aboutMeCaptions[carouselCursor]);
+    }
+  }
+
+  function prevSlide() {
+    if (carouselCursor > 0) {
+      setCarouselCursorPrev(carouselCursor);
+      setCarouselCursor(carouselCursor - 1);
+    } else {
+      setCarouselCursorPrev(carouselCursor);
+      setCarouselCursor(0);
+      setBioText(aboutMeCaptions[carouselCursor]);
+    }
+  }
 
   const handleScroll = () => {
     const sectionTop =
@@ -21,7 +52,7 @@ const AboutMe = () => {
       window.scrollY;
     if (window.scrollY >= sectionTop - 600) {
       window.removeEventListener("scroll", handleScroll);
-      setBioText(`Who am I?`);
+      setBioText(aboutMeCaptions[carouselCursor]);
     }
   };
 
@@ -29,68 +60,70 @@ const AboutMe = () => {
     window.addEventListener("scroll", handleScroll);
   }, []);
   return (
-    <div
-      id="aboutMe"
-      className="relative bg-home-bg-secondary bg-cover z-40 w-full h-screen"
+    <AboutMeContext.Provider
+      value={{
+        nextSlide,
+        prevSlide,
+        carouselCursor,
+        setCarouselCursor,
+        carouselCursorPrev,
+        setCarouselCursorPrev,
+      }}
     >
-      <h1 className="absolute -translate-y-20 xl:block hidden left-0 text-[18rem]! text-home-text-tertiary! z-1">
-        ABOUT
-      </h1>
-
-      <div className="flex-col flex justify-center items-center">
-        <div className="absolute z-0 bg-fixed flex-col justify-center w-full h-full" />
-        <Section
+      <div className="relative bg-home-bg-secondary bg-cover z-40 w-full h-screen">
+        <h1 className="absolute -translate-y-20 xl:block hidden left-0 text-[18rem]! text-home-text-tertiary! z-1">
+          ABOUT
+        </h1>
+        <div
           id="aboutMe"
-          className="xl:gap-24 flex justify-center h-screen items-center w-full md:w-[90%] xl:w-[90%] z-5"
+          className="flex justify-center items-center relative y w-full h-screen"
         >
-          <div className="xl:block hidden w-full h-[50%]">
-            <Carousel
-              slides={slides}
-              className="hidden w-full h-full md:block pt-48 pb-48 rounded"
-            />
-          </div>
-
-          <div className="h-screen w-full flex flex-col justify-center items-center gap-6 ">
-            <motion.div
-              variants={fadeIn(0)}
-              whileInView={"show"}
-              initial="hidden"
-              viewport={{ once: true, amount: 0 }}
+          <div className="flex flex-col w-[90%] h-fit justify-center items-center gap-6">
+            {/* <!-- Carousel and AboutMe Text --> */}
+            <Section
+              id="aboutMe"
+              className="xl:gap-24 flex justify-center min-h-fit! items-center w-full md:w-[90%] xl:w-[90%] z-5"
             >
-              <h1
-                ref={ref}
-                className="text-white font-tertiary text-3xl xl:text-7xl tracking-wider sm:!text-5xl text-center font-bold w-[12ch] sm:w-[24ch]"
-              ></h1>
-            </motion.div>
+              <div className="xl:block hidden w-full h-[50%]">
+                <AboutMeCarousel
+                  slides={slides}
+                  className="hidden w-full h-full md:block pt-48 pb-48 rounded"
+                />
+              </div>
 
-            <motion.div
-              variants={fadeIn(1)}
-              whileInView={"show"}
-              initial="hidden"
-              viewport={{ once: true, amount: 0 }}
-            >
-              <p className="text-center text-[1.1rem] sm:text-2xl! sm:text-center  font-secondary  md:text-[1.8rem]! xl:text-[1.1rem]! mt-7  text-white/90 text-pretty w-[30ch] sm:w-[40ch] lg:w-[50ch] xl:w-[60ch] font-light ">
-                I’m a junior computer science student who uses technology to
-                improve the content creation and educational spaces, as well as
-                experiment with fun and exciting ideas. My favorite project
-                right now is{" "}
-                <a
-                  href="/projectRebirth"
-                  rel="noopener noreferrer"
-                  className="hover:text-purple-800 text-home-accent-primary"
+              <div className="h-full w-full flex flex-col justify-center items-center gap-6 ">
+                <motion.div
+                  variants={fadeIn(0)}
+                  whileInView={"show"}
+                  initial="hidden"
+                  viewport={{ once: true, amount: 0 }}
                 >
-                  Rebirth
-                </a>
-                , a rhythm game based around the concept of game state
-                alternation. Outside of programming, art, music, and content
-                creation are my guilty pleasures, and I integrate them into my
-                works whenever the opportunity presents itself.
-              </p>
-            </motion.div>
+                  <h1
+                    ref={ref}
+                    className="text-white font-tertiary text-3xl xl:text-7xl tracking-wider sm:!text-5xl text-center font-bold w-[12ch] sm:w-[24ch]"
+                  ></h1>
+                </motion.div>
+
+                <motion.div
+                  variants={fadeIn(1)}
+                  whileInView={"show"}
+                  initial="hidden"
+                  viewport={{ once: true, amount: 0 }}
+                >
+                  {
+                    <p className="text-center text-[1.1rem] sm:text-2xl! sm:text-center  font-secondary  md:text-[1.8rem]! xl:text-[1.1rem]! mt-7  text-white/90 text-pretty w-[30ch] sm:w-[40ch] lg:w-[50ch] xl:w-[50ch] font-light ">
+                      {aboutMeText[carouselCursor]}
+                    </p>
+                  }
+                </motion.div>
+              </div>
+            </Section>
+
+            <AboutMeProgressBar slides={slides} />
           </div>
-        </Section>
+        </div>
       </div>
-    </div>
+    </AboutMeContext.Provider>
   );
 };
 

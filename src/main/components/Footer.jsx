@@ -7,6 +7,7 @@ const Footer = () => {
       className="relative flex flex-col 
     bg-home-bg-primary
     text-gray-200 mx-auto 
+    z-50
     items-center
     justify-center"
     >
