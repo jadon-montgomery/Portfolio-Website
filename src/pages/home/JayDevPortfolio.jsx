@@ -4,7 +4,7 @@ import Projects from "./components/Projects";
 import AboutMe from "./components/AboutMe";
 import Footer from "./components/Footer";
 import Contact from "./components/Contact";
-import Skills from "./components/Skills";
+import Stack from "./components/Stack";
 
 const JayDevPortfolio = () => {
   return (
@@ -16,7 +16,7 @@ const JayDevPortfolio = () => {
         <Hero />
         <Projects />
         <AboutMe />
-        <Skills />
+        <Stack />
         <Contact />
         <Footer />
       </div>

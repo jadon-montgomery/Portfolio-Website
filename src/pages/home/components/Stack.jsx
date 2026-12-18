@@ -1,32 +1,32 @@
 import React from "react";
-import SkillCard from "./SkillCard";
+import StackCard from "./StackCard";
 import { motion } from "framer-motion";
 import { fadeIn } from "../../../animationVariants";
 
-const Skills = () => {
-  const [hideSkillsHeading, setHideSkillsHeading] = React.useState(false);
+const Stack = () => {
+  const [hideStackHeading, setHideStackHeading] = React.useState(false);
 
   window.addEventListener("scroll", () => {
     const isPastScrollThreshold = window.scrollY >= 2000;
     if (isPastScrollThreshold) {
-      setHideSkillsHeading(false);
+      setHideStackHeading(false);
     } else {
-      setHideSkillsHeading(true);
+      setHideStackHeading(true);
     }
 
     // console.log(window.scrollY, isPastScrollThreshold);
   });
   return (
     <div
-      id="skills"
+      id="stack"
       className="z-10 flex relative overflow-hidden flex-col justify-center items-center"
     >
       <h1 className="pt-16 text-center md:tracking-wider font-primary sm:text-5xl! w-[16ch] font-extralight! z-1">
         My Tech Stack
       </h1>
       <h1
-        id="skills-heading"
-        className={`${hideSkillsHeading ? "hidden!" : ""} absolute translate-y-20 translate-x-40 top-0 xl:block xl:fixed hidden left-1/2 text-[24rem]! text-home-background-text/80!`}
+        id="stack-heading"
+        className={`${hideStackHeading ? "hidden!" : ""} absolute translate-y-20 translate-x-40 top-0 xl:block xl:fixed hidden left-1/2 text-[24rem]! text-home-background-text/80!`}
       >
         Stack
       </h1>
@@ -39,56 +39,56 @@ const Skills = () => {
       >
         <div className="flex justify-center items-center h-fit scale-65 pt-2 pb-24">
           <div className=" mt-2 mb-16 flex flex-col md:grid md:grid-cols-6 md:grid-rows-2 justify-center items-center h-fit gap-16 xl:gap-32">
-            <SkillCard
+            <StackCard
               sourceLink="https://isocpp.org/"
               iconClass={"devicon-cplusplus-plain"}
             />
-            <SkillCard
+            <StackCard
               sourceLink="https://isocpp.org/"
               iconClass={"devicon-javascript-plain"}
             />
 
-            <SkillCard
+            <StackCard
               sourceLink="https://www.adobe.com/products/photoshop.html?promoid=RBS7NL7F&mv=other"
               iconClass={"devicon-typescript-plain"}
             />
-            <SkillCard
+            <StackCard
               sourceLink="https://en.wikipedia.org/wiki/HTML"
               iconClass={"devicon-html5-plain"}
             />
 
-            <SkillCard
+            <StackCard
               sourceLink="https://nodejs.org/en"
               iconClass={"devicon-nodejs-plain"}
             />
-            <SkillCard
+            <StackCard
               sourceLink="https://www.adobe.com/products/photoshop.html?promoid=RBS7NL7F&mv=other"
               iconClass={"devicon-supabase-plain"}
             />
-            <SkillCard
+            <StackCard
               sourceLink="https://www.qt.io/"
               iconClass={"devicon-qt-original"}
             />
 
-            <SkillCard
+            <StackCard
               sourceLink="https://react.dev/"
               iconClass={"devicon-react-original"}
             />
 
-            <SkillCard
+            <StackCard
               sourceLink="https://tailwindcss.com/"
               iconClass={"devicon-tailwindcss-original"}
             />
-            <SkillCard
+            <StackCard
               sourceLink="https://godotengine.org/"
               iconClass={"devicon-godot-plain-wordmark"}
             />
 
-            <SkillCard
+            <StackCard
               sourceLink="https://www.adobe.com/products/photoshop.html?promoid=RBS7NL7F&mv=other"
               iconClass={"devicon-photoshop-plain"}
             />
-            <SkillCard
+            <StackCard
               sourceLink="https://www.adobe.com/products/photoshop.html?promoid=RBS7NL7F&mv=other"
               iconClass={"devicon-premierepro-plain"}
             />
@@ -99,4 +99,4 @@ const Skills = () => {
   );
 };
 
-export default Skills;
+export default Stack;

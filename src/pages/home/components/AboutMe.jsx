@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Section from "../../../components/Section";
-import SkillCard from "./SkillCard";
+import StackCard from "./StackCard";
 import { motion } from "framer-motion";
 import { fadeIn } from "../../../animationVariants";
 import { useScramble } from "use-scramble";
@@ -18,6 +18,7 @@ const AboutMe = () => {
   const [activeSlide, setActiveSlide] = useState(0);
   const [previousSlide, setPreviousSlide] = useState(0);
   const [bioText, setBioText] = useState("");
+
   const { ref } = useScramble({
     overflow: false,
     text: aboutMeCaptions[activeSlide],
@@ -80,9 +81,7 @@ const AboutMe = () => {
         >
           <div className="flex flex-col w-[90%] h-fit justify-center items-center gap-6">
             {/* <!-- Carousel and AboutMe Text --> */}
-            <Section
-              className="flex justify-center min-h-fit! items-center w-full md:w-[90%] z-5"
-            >
+            <Section className="flex justify-center min-h-fit! items-center w-full md:w-[90%] z-5">
               <div className="xl:block hidden w-full h-[50%]">
                 <AboutMeCarousel slides={slides} />
               </div>

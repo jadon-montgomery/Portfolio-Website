@@ -16,8 +16,8 @@ export const homeNavigation = [
   },
   {
     id: 3,
-    title: "Skills",
-    url: "/#skills",
+    title: "Stack",
+    url: "/#stack",
   },
 ];
 

@@ -1,4 +1,4 @@
-const SkillCard = ({ iconClass, sourceLink }) => {
+const StackCard = ({ iconClass, sourceLink }) => {
   return (
     //Make these draggable within the section (website within the website)
     <button
@@ -12,4 +12,4 @@ const SkillCard = ({ iconClass, sourceLink }) => {
   );
 };
 
-export default SkillCard;
+export default StackCard;

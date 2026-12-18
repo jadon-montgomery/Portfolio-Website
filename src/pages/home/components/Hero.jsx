@@ -63,8 +63,8 @@ const Hero = () => {
     const projectSectionTop =
       document.querySelector("#projects").getBoundingClientRect().top +
       window.scrollY;
-    const skillsSectionTop =
-      document.querySelector("#skills").getBoundingClientRect().top +
+    const stackSectionTop =
+      document.querySelector("#stack").getBoundingClientRect().top +
       window.scrollY;
 
     if (window.scrollY >= projectSectionTop - navigationOffsetY) {
@@ -72,7 +72,7 @@ const Hero = () => {
       if (window.scrollY >= aboutSectionTop - navigationOffsetY) {
         setActiveSection(2);
       }
-      if (window.scrollY >= skillsSectionTop - navigationOffsetY) {
+      if (window.scrollY >= stackSectionTop - navigationOffsetY) {
         setActiveSection(3);
       }
     } else {
