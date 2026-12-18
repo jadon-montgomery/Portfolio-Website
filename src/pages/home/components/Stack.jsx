@@ -44,12 +44,12 @@ const Stack = () => {
               iconClass={"devicon-cplusplus-plain"}
             />
             <StackCard
-              sourceLink="https://isocpp.org/"
+              sourceLink="https://developer.mozilla.org/en-US/docs/Web/JavaScript"
               iconClass={"devicon-javascript-plain"}
             />
 
             <StackCard
-              sourceLink="https://www.adobe.com/products/photoshop.html?promoid=RBS7NL7F&mv=other"
+              sourceLink="https://www.typescriptlang.org/"
               iconClass={"devicon-typescript-plain"}
             />
             <StackCard
@@ -62,7 +62,7 @@ const Stack = () => {
               iconClass={"devicon-nodejs-plain"}
             />
             <StackCard
-              sourceLink="https://www.adobe.com/products/photoshop.html?promoid=RBS7NL7F&mv=other"
+              sourceLink="https://supabase.com/"
               iconClass={"devicon-supabase-plain"}
             />
             <StackCard

@@ -106,7 +106,7 @@ const AboutMe = () => {
                   viewport={{ once: true, amount: 0 }}
                 >
                   {
-                    <p className="text-center text-[1.3rem]! xl:text-[1.1rem] font-secondary  mt-7 text-white/90 w-[30ch] sm:w-[40ch] lg:w-[50ch] font-light">
+                    <p className="text-start text-[1.3rem] xl:text-[1.1rem]! font-secondary  mt-7 text-white/90 w-[30ch] sm:w-[40ch] lg:w-[50ch] font-light">
                       {aboutMeText[activeSlide]}
                     </p>
                   }

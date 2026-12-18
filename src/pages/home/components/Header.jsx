@@ -93,7 +93,7 @@ const Header = () => {
             className={`block font-primary tracking-widest relative lg:text-[.7rem] uppercase
             text-neutral-100 hover:text-home-accent-primary transition-colors
               px-6 py-6
-              md:py-8 lg:-mr-0.25
+              md:py-8 
               lg:leading-5 xl:px-8`}
           >
             {item.title}
@@ -101,7 +101,7 @@ const Header = () => {
         ))}
 
         <div
-          className={`${isNavOpen ? "hidden" : ""} mx-12  h-fit w-full flex justify-end items-center`}
+          className={`${isNavOpen ? "hidden" : ""} mr-8 h-fit w-full flex justify-end items-center`}
         >
           <CallToActionButton label="Contact"></CallToActionButton>
         </div>
