@@ -1,0 +1,29 @@
+{
+  "slides": [
+    {
+      "src": "/DeskSetupPfp.jpg",
+      "alt": "Desk picture"
+    },
+    {
+      "src": "/SonicWorldReimagined.png",
+      "alt": "Desk picture"
+    },
+    {
+      "src": "/UGAStadium.jpg",
+      "alt": "Desk picture"
+    },
+    {
+      "src": "/KGU.jpg",
+      "alt": "Kansai Gaidai University picture"
+    }
+  ],
+
+  "aboutMeText": [
+    "I'm a 3rd year computer science student who uses technology to innovate in creative fields.  My passion is using present-day technology to modernize software for reliability and efficiency, and I'm constantly looking to improve my problem-solving skills through hands-on development and theory.",
+    "I started learning to code when I was as young as 11 years old, starting with self-taught game development in Scratch and eventually branching out to Unreal Engine and Godot for more involved problem solving. As the tech industry evolved, I began looking toward software engineering for more development opportunities...",
+    "My college education started at Chattahoochee Technical College, where I built an intuition for navigating college-level coursework and learned strong study habits. I later transferred to the University of Georgia (UGA) where I solidified my major as Computer Science, and immersed myself in the community through organizations like Kappa Theta Pi and UGA's Odyssey Mentorship group.",
+    "I've been invited to attend Kansai Gaidai University in Osaka, Japan through UGA's Spring 2027 study abroad program. Throughout my stay, I'll be focusing on learning how to navigate life in Japan, and developing skills that extend well beyond what I've been able to achieve in the United States."
+  ],
+
+  "aboutMeCaptions": ["Who am I", "Game Dev", "Education", "What's Next"]
+}

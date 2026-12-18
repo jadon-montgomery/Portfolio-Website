@@ -1,0 +1,102 @@
+import React from "react";
+import Section from "../../../components/Section";
+import ProjectCard from "./ProjectCard";
+import { motion } from "framer-motion";
+import { fadeIn } from "../../../animationVariants";
+import { div } from "framer-motion/client";
+
+const Projects = () => {
+  const [hideProjectsHeading, setHideProjectsHeading] = React.useState(false);
+
+  window.addEventListener("scroll", () => {
+    const isPastScrollThreshold = window.scrollY >= 2000;
+    if (isPastScrollThreshold) {
+      console.log("HIDE");
+      setHideProjectsHeading(true);
+    } else {
+      setHideProjectsHeading(false);
+    }
+  });
+  return (
+    <div
+      id="projects"
+      className="relative z-0 flex flex-col h-fit items-center justify-center pt-16"
+    >
+      <h1 className="text-white mt-16 text-center xl:text-start font-primary w-[16ch] md:w-fit font-extralight! z-10">
+        What I've been working on lately...
+      </h1>
+
+      <h1
+        className={` absolute xl:fixed top-0 translate-x-200 translate-y-50 text-[24rem]! text-home-background-text/80! ${hideProjectsHeading ? "hidden!" : ""}`}
+      >
+        PROJECTS
+      </h1>
+
+      <motion.div
+        variants={fadeIn(0, "up", 0.8)}
+        whileInView={"show"}
+        initial="hidden"
+        viewport={{ once: true, amount: 0 }}
+        className="mt-24 mb-24 no-scrollbar w-full h-fit md:px-48 sm:px-24 "
+      >
+        <div className="w-full h-fit flex flex-col  xl:grid xl:grid-cols-2 xl:grid-rows-2 justify-center xl:items-center gap-6 lg:gap-16">
+          <ProjectCard
+            className="col-span-2"
+            imageSrc="/ProjectRebirth.png"
+            imageAlt="Rebirth Title Image"
+            description="An experimental rhythm game crafted with Qt and Miniaudio frameworks."
+            title="Rebirth"
+            href="/projectRebirth"
+          />
+
+          <ProjectCard
+            className="col-span-2"
+            imageSrc="/ProjectArchRide.png"
+            imageAlt="ArchRide Image"
+            description="A class transportation planner for students at the University of Georgia"
+            title="ArchRide"
+            href="https://github.com/nandanpraveen/ArchRide"
+          />
+
+          <ProjectCard
+            imageSrc="/ProjectQuizzer.png"
+            imageAlt="Quizzer Image"
+            description="A self-quizzing website produced with base JavaScript."
+            title="Quizzer"
+            href="https://github.com/The-Jay-Dev/Quizzer-Website"
+          />
+
+          <ProjectCard
+            imageSrc="/ProjectVChop.png"
+            imageAlt="VChop Image"
+            description="Automatic video trimmer for content creators "
+            title="VChop"
+            href="https://github.com/jadon-montgomery/VChop"
+          />
+
+          <ProjectCard
+            imageSrc="/GodotTrajectoryLineScreen.png"
+            imageAlt="Trajectory Line Project Image"
+            description="A trajectory line that predicts the player's jump path."
+            title="Trajectory Line Engine"
+            href="https://github.com/jadon-montgomery/2D-Trajectory-Line-GodotV4.3"
+          />
+
+          <ProjectCard
+            className="row-span-2"
+            imageSrc="/FileExplorerMainScreen.png"
+            imageAlt="File Explorer Project Image"
+            description="A tool for automatic file renaming."
+            title="File Sorter"
+            href="https://github.com/jadon-montgomery/File-Sorter"
+          />
+        </div>
+      </motion.div>
+
+      <button></button>
+      {/* </div> */}
+    </div>
+  );
+};
+
+export default Projects;

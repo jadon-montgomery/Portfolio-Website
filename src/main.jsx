@@ -4,13 +4,12 @@ import {
   createBrowserRouter,
   RouterProvider as Router,
 } from "react-router-dom";
-import App from "./JayDevPorfolio.jsx";
 import "./index.css";
-import JayDevPorfolio from "./JayDevPorfolio.jsx";
-import ProjectRebirth from "./ProjectRebirth.jsx";
+import JayDevPortfolio from "./pages/home/JayDevPortfolio.jsx";
+import ProjectRebirth from "./pages/rebirth/ProjectRebirth.jsx";
 
 const router = createBrowserRouter([
-  { path: "/", element: <JayDevPorfolio /> },
+  { path: "/", element: <JayDevPortfolio /> },
   { path: "/projectRebirth", element: <ProjectRebirth /> },
 ]);
 ReactDOM.createRoot(document.getElementById("root")).render(
