@@ -4,8 +4,9 @@ This website is the central hub for all of my projects, blogs, and future endeav
 While it's still in its early stages, I plan to enhance it with many new features and effects over time, while significantly improving my knowledge of JavaScript along the way. 
 
 <p align="center">
-<img width="1902" height="950" alt="image" src="https://github.com/user-attachments/assets/e3ab9aec-5908-46e6-afaf-f48aac21767a" />
-<img width="1841" height="1032" alt="PorfolioSiteDemo2" src="https://github.com/user-attachments/assets/490db4b5-2ee4-495c-9cb9-a3cc83172e4f" />
+<img width="1882" height="1022" alt="PortfolioSiteDemo" src="https://github.com/user-attachments/assets/21bd1a6c-e4b0-4826-a771-67142ac1296c" />
+<img width="1886" height="1017" alt="PortfolioSiteDemo2" src="https://github.com/user-attachments/assets/60c58a49-31ed-4823-a143-cdc470e290dd" />
+<img width="1841" height="1032" alt="PorfolioSiteDemo3" src="https://github.com/user-attachments/assets/490db4b5-2ee4-495c-9cb9-a3cc83172e4f" />
 </p>
 <Br>
 <Br>
