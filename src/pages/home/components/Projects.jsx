@@ -27,7 +27,7 @@ const Projects = () => {
       </h1>
 
       <h1
-        className={` md:absolute xl:fixed top-0 translate-x-200 translate-y-50 text-[24rem]! text-home-background-text/80! ${hideProjectsHeading ? "hidden!" : ""}`}
+        className={` absolute xl:fixed top-0 translate-x-200 translate-y-50 text-[24rem]! text-home-background-text/80! ${hideProjectsHeading ? "hidden!" : ""}`}
       >
         PROJECTS
       </h1>
@@ -37,7 +37,7 @@ const Projects = () => {
         whileInView={"show"}
         initial="hidden"
         viewport={{ once: true, amount: 0 }}
-        className="mt-24 mb-24 no-scrollbar w-full h-fit lg:px-48 "
+        className="mt-24 mb-24 no-scrollbar w-full h-fit md:px-48 sm:px-24 "
       >
         <div className="w-full h-fit flex flex-col  xl:grid xl:grid-cols-2 xl:grid-rows-2 justify-center xl:items-center gap-6 lg:gap-16">
           <ProjectCard

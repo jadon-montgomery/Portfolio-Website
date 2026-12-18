@@ -13,7 +13,7 @@ const AboutMeCarousel = ({ slides }) => {
     setPreviousSlide,
   } = useAboutMeContext();
   return (
-    <div className="relative overflow-hidden flex items-center w-[36rem] h-96 hover:drop-shadow-sm transition hover:scale-[100.8%]">
+    <div className="relative scale-[80%] xl:scale-[100%] overflow-hidden flex items-center w-[36rem] h-96 hover:drop-shadow-sm transition hover:scale-[100.8%]">
       <BsArrowLeftCircleFill
         className="carousel-arrow carousel-arrow-left cursor-pointer z-20"
         onClick={prevSlide}

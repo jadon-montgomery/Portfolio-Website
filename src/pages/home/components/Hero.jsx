@@ -119,7 +119,7 @@ const Hero = () => {
                   }}
                   onAnimationComplete={!isLargeScreen ? enableSubtitle : ""}
                 >
-                  <h1 className="text-white tracking-widest font-primary md:text-7xl! lg:text-5xl! sm:text-8xl! text-center font-black! w-fit!">
+                  <h1 className="text-white tracking-widest font-primary md:text-7xl! lg:text-5xl! sm:text-7xl! text-center font-black! w-fit!">
                     Jadon Montgomery
                   </h1>
                 </motion.div>

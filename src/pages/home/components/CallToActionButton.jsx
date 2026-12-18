@@ -6,7 +6,7 @@ const CallToActionButton = ({ label }) => {
 
   return (
     <button
-      className={`${textSelect} hidden md:flex`}
+      className={`${textSelect}  md:flex`}
       onClick={() => {
         setBtnText("jaydevhq@gmail.com");
         setTextSelect("select-all");

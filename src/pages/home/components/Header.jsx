@@ -58,7 +58,7 @@ const Header = () => {
         >
           <img
             src="/JayDevLogo.png"
-            className="hover:scale-[110%]"
+            className="hover:scale-[110%] transition w-[15%]"
             alt="JayDev"
           />
         </a>
@@ -80,7 +80,7 @@ const Header = () => {
           >
             <img
               src="/JayDevLogo.png"
-              className="hover:scale-[110%] transition lg:w-[20%]"
+              className="hover:scale-[110%] transition md:w-[50%] lg:w-[20%]"
               alt="JayDev"
             />
           </a>

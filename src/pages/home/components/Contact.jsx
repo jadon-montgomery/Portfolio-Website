@@ -6,7 +6,7 @@ const Contact = () => {
   return (
     <div
       id="contact"
-      className="z-20 relative h-96 flex flex-col justify-center items-center rounded-t-xl bg-home-bg-secondary"
+      className="z-20 pt-8 pb-8 relative h-fit flex flex-col justify-center items-center rounded-t-xl bg-home-bg-secondary"
     >
       <div className="w-[80%] h-[40%] z-1 flex flex-col justify-center gap-6 items-center">
         <div className="w-[30ch] sm:w-[50ch] flex justify-center items-center">

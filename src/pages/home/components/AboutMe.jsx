@@ -81,8 +81,8 @@ const AboutMe = () => {
         >
           <div className="flex flex-col w-[90%] h-fit justify-center items-center gap-6">
             {/* <!-- Carousel and AboutMe Text --> */}
-            <Section className="flex justify-center min-h-fit! items-center w-full md:w-[90%] z-5">
-              <div className="xl:block hidden w-full h-[50%]">
+            <Section className="flex xl:flex-row flex-col justify-center min-h-fit! items-center w-full md:w-[90%] z-5">
+              <div className="lg:flex items-center justify-center hidden w-full h-[50%]">
                 <AboutMeCarousel slides={slides} />
               </div>
 
@@ -106,7 +106,7 @@ const AboutMe = () => {
                   viewport={{ once: true, amount: 0 }}
                 >
                   {
-                    <p className="text-center text-[1.1rem] sm:text-2xl! font-secondary md:text-[1.8rem]! xl:text-[1.1rem]! mt-7 text-white/90 text-pretty w-[30ch] sm:w-[40ch] lg:w-[50ch] font-light">
+                    <p className="text-center text-[1.3rem]! xl:text-[1.1rem] font-secondary  mt-7 text-white/90 w-[30ch] sm:w-[40ch] lg:w-[50ch] font-light">
                       {aboutMeText[activeSlide]}
                     </p>
                   }

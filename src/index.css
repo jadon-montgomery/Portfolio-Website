@@ -41,10 +41,12 @@ h1 {
 }
 .carousel-arrow-left {
   left: 1rem;
+  @apply scale-[150%] xl:scale-[100%];
 }
 
 .carousel-arrow-right {
   right: 1rem;
+  @apply scale-[150%] xl:scale-[100%];
 }
 
 .carousel-indicator {
