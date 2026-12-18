@@ -1,19 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-primary: "Source Code Pro", "sans-serif";
-}
-
-@theme {
-  --font-secondary: "Inter", "sans-serif";
-}
-@theme {
-  --font-tertiary: "Roboto", "sans-serif";
+  --font-primary: "Roboto", sans-serif;
+  --font-secondary: "Inter", sans-serif;
+  --font-tertiary: "Space Grotesk Pro", sans-serif;
 }
 
 * {
@@ -35,69 +28,47 @@ h1 {
     scrollbar-width: none; /* Firefox */
   }
 }
-*/ largerH1 {
-  font-weight: bold !important;
-  font-size: 6rem !important;
-}
 .rebirth-cta-btn {
   @apply rounded-md font-semibold cursor-pointer tracking-wider;
 }
 
-.main-socials-btn {
+.cta-btn {
   @apply rounded-full font-semibold cursor-pointer tracking-wider;
 }
 
-.main-cta-btn {
-  @apply rounded-full font-semibold cursor-pointer tracking-wider;
+.carousel-arrow {
+  @apply absolute w-8 h-8 text-white hover:text-home-accent-primary hover:scale-[110%] transition duration-200;
 }
-
-.projects-anchor {
-  scroll-margin-top: 100px;
-}
-
-.arrow {
-  @apply absolute w-8 h-8 text-white hover:scale-[110%] transition duration-200;
-}
-.arrow-left {
+.carousel-arrow-left {
   left: 1rem;
-  @apply hover:text-home-accent-primary;
 }
 
-.arrow-right {
+.carousel-arrow-right {
   right: 1rem;
-  @apply hover:text-home-accent-primary;
 }
 
-.indicator {
+.carousel-indicator {
   @apply bg-white mr-1.5 ml-1.5 h-2 w-2 rounded-full border-none;
 }
 
-.indicator-container {
+.carousel-indicators {
   @apply flex absolute bottom-4 right-1/2;
 }
 
-.glow {
-  box-shadow: 0 0 60px #ffffff;
-}
-
-.glow-accent {
-  box-shadow: 0 0 60px #15eadc;
-}
-
-.progress-container {
+.about-progress-track {
   @apply flex bg-gray-400 h-[2px] justify-between relative w-full;
 }
-.progress {
+.about-progress {
   @apply left-0 top-0 h-full absolute bg-white w-[50%];
 }
-.progress-circle .progress-caption {
-  @apply absolute font-primary font-extralight text-[1rem] top-8 text-home-text-primary;
+.about-progress-circle .about-progress-caption {
+  @apply absolute font-primary font-extralight text-[1rem] top-8 text-white;
 }
 
-.progress-circle {
+.about-progress-circle {
   @apply bg-gray-400 -translate-y-[50%] rounded-[50%] w-[20px] h-[20px] flex justify-center items-center transition;
 }
-.progress-circle.active {
+.about-progress-circle.active {
   @apply bg-home-accent-primary shadow-[0_0_10px_var(--color-home-accent-primary)] scale-[120%];
 }
 h2 {
@@ -117,9 +88,8 @@ p {
   --color-purity: #fdfdfd;
   --color-home-bg-primary: #02081f;
   --color-home-bg-secondary: #0a1429;
-  --color-home-text-primary: #ffffff;
-  --color-home-text-secondary: #161f45;
-  --color-home-text-tertiary: #1e2a4d;
+  --color-home-background-text: #161f45;
+  --color-home-background-text-alt: #1e2a4d;
   --color-home-accent-primary: #57bdfa;
   --color-home-bg-dots: color-mix(in srgb, #243168 85%, black);
 }
