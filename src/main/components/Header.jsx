@@ -82,7 +82,7 @@ const Header = () => {
             key={item.id}
             href={item.url}
             onClick={handleClick}
-            className={`block relative font-code lg:text-[.8rem] uppercase
+            className={`block font-tertiary tracking-widest relative font-code lg:text-[.8rem] uppercase
             text-neutral-100  hover:text-home-accent-primary  transition-colors
               px-6 py-6 
               md:py-8 lg:-mr-0.25

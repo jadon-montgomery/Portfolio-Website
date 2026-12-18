@@ -19,7 +19,7 @@ const AboutProgressBar = ({ slides }) => {
               key={index}
               class={`progress-circle ${carouselCursor === index ? "active" : ""}`}
             >
-              <div class="progress-caption w-[20ch] text-center">
+              <div class="progress-caption w-[20ch] font-tertiary! tracking-wider text-center">
                 {aboutMeCaptions[index]}
               </div>
             </div>

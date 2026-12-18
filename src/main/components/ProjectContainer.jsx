@@ -41,7 +41,7 @@ const ProjectContainer = ({
                 viewport={{ once: true, amount: 0 }}
               >
                 <div className="flex flex-col justify-center items-start">
-                  <h3 className="text-[0.8rem] lg:text-3xl!  font-primary font-light!">
+                  <h3 className="text-[0.8rem] lg:text-3xl! tracking-wider font-tertiary font-light!">
                     {projectTitle}
                   </h3>
                   <div className="h-0.5 bg-white w-[120%]" />
@@ -54,7 +54,7 @@ const ProjectContainer = ({
                 initial="hidden"
                 viewport={{ once: true, amount: 0 }}
               >
-                <p className="text-start text-[0.8rem] lg:text-[1rem] z-20 font-secondary font-light!  w-[26ch] lg:w-[40ch]">
+                <p className="text-start text-[0.8rem] lg:text-[1rem] z-20 font-tertiary font-light!  w-[26ch] lg:w-[40ch]">
                   {description}
                 </p>
               </motion.div>

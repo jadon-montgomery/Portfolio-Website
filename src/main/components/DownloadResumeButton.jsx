@@ -14,7 +14,7 @@ const DownloadResumeButton = () => {
   return (
     <button
       onClick={downloadResume}
-      className="mt-6 p-6 scale-90 cursor-pointer text-center flex hover:scale-[95%] hover:shadow-[0_0_20px_#7c3fff]/80 items-center duration-200 transition justify-center hover:bg-white hover:text-home-accent-primary  border-white border-2 font-primary text-white rounded-2xl"
+      className="font-tertiary tracking-widest mt-6 p-6 scale-90 cursor-pointer text-center flex hover:scale-[95%] hover:shadow-[0_0_20px_var(--color-home-accent-primary)]/80 items-center duration-200 transition justify-center hover:bg-white hover:text-home-accent-primary  border-white border-2 text-white rounded-2xl"
     >
       Download Resume
     </button>

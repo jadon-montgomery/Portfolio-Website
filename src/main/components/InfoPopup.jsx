@@ -37,7 +37,7 @@ const InfoPopup = ({ beginIntroAnimation, largeScreen }) => {
 
         <div>
           <img
-            className="object-cover mt-4"
+            className="object-cover mt-4 "
             width={500}
             height={93}
             src="/PopupIndicator.png"
@@ -52,7 +52,11 @@ const InfoPopup = ({ beginIntroAnimation, largeScreen }) => {
             }}
             className="absolute min-w-[15rem] hidden xl:flex top-32 left-105 scale-[30%]  "
           >
-            <img src="/SectionedCircle.png" alt="" />
+            <img
+              src="/SectionedCircle.png"
+              alt=""
+              className="hover:scale-[110%] transition"
+            />
           </motion.div>
         </div>
       </div>

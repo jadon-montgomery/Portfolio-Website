@@ -100,7 +100,7 @@ const AboutMe = () => {
                 >
                   <h1
                     ref={ref}
-                    className="text-white font-tertiary text-3xl xl:text-7xl tracking-wider sm:!text-5xl text-center font-bold w-[12ch] sm:w-[24ch]"
+                    className="text-white font-secondary text-3xl xl:text-7xl tracking-wider sm:!text-5xl text-center font-bold! w-[12ch] sm:w-[24ch]"
                   ></h1>
                 </motion.div>
 

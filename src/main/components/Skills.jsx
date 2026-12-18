@@ -22,7 +22,7 @@ const Skills = () => {
       id="skills"
       className="z-10 flex relative overflow-hidden flex-col pattern-dots justify-center items-center  "
     >
-      <h1 className=" pt-16 lg:pb-4 md:text-start text-center md:tracking-wider font-tertiary text-9xl sm:text-5xl! w-[12ch] font-black! z-1">
+      <h1 className=" pt-16 lg:pb-4 md:text-start text-center md:tracking-wider font-tertiary text-9xl sm:text-5xl! w-[12ch] font-extralight! z-1">
         My Skills
       </h1>
       <h1
