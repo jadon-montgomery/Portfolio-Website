@@ -44,7 +44,7 @@ const Projects = () => {
             className="col-span-2"
             imageSrc="/ProjectRebirth.png"
             imageAlt="Rebirth Title Image"
-            description="An experimental rhythm game crafted with Qt and Miniaudio frameworks."
+            description="An experimental rhythm game crafted with Qt and Miniaudio frameworks"
             title="Rebirth"
             href="/projectRebirth"
           />
@@ -61,7 +61,7 @@ const Projects = () => {
           <ProjectCard
             imageSrc="/ProjectQuizzer.png"
             imageAlt="Quizzer Image"
-            description="A self-quizzing website produced with base JavaScript."
+            description="A self-quizzing website produced with base JavaScript"
             title="Quizzer"
             href="https://github.com/The-Jay-Dev/Quizzer-Website"
           />
@@ -75,10 +75,18 @@ const Projects = () => {
           />
 
           <ProjectCard
+            imageSrc="/Project2DPlatformerEngine.png"
+            imageAlt="2D Platformer Engine Project Image"
+            description="A Mario-physics inspired custom platformer engine"
+            title="2D Platformer Engine"
+            href="https://github.com/jadon-montgomery/2D-Platformer-Engine"
+          />
+
+          <ProjectCard
             imageSrc="/GodotTrajectoryLineScreen.png"
             imageAlt="Trajectory Line Project Image"
-            description="A trajectory line that predicts the player's jump path."
-            title="Trajectory Line Engine"
+            description="A trajectory line that predicts the player's jump path"
+            title="Trajectory Line"
             href="https://github.com/jadon-montgomery/2D-Trajectory-Line-GodotV4.3"
           />
 
@@ -86,7 +94,7 @@ const Projects = () => {
             className="row-span-2"
             imageSrc="/FileExplorerMainScreen.png"
             imageAlt="File Explorer Project Image"
-            description="A tool for automatic file renaming."
+            description="A tool for automatic file renaming"
             title="File Sorter"
             href="https://github.com/jadon-montgomery/File-Sorter"
           />

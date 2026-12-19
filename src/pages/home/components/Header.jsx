@@ -58,13 +58,13 @@ const Header = () => {
         >
           <img
             src="/JayDevLogo.png"
-            className="hover:scale-[110%] transition w-[30%]"
+            className="hover:scale-[110%] transition w-[20%] md:w-[30%]"
             alt="JayDev"
           />
         </a>
 
         <button
-          className={`lg:hidden w-[15%] ${isNavOpen ? "right-0 absolute top-4 mr-6" : "mt-6 mb-6 mr-8"}`}
+          className={`lg:hidden w-[10%] md:w-[15%] ${isNavOpen ? "right-0 absolute top-4 mr-6" : "mt-6 mb-6 mr-8"}`}
           onClick={toggleNavigation}
         >
           <MenuIcon isNavOpen={isNavOpen} />
