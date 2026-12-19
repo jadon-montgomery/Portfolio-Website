@@ -14,11 +14,11 @@ This portfolio website serves as a central hub for all of my projects, blogs, an
 - Interactive animations and smooth transitions made possible through Tailwind and Framer Motion 
 - Incorporates a responsive design, ensuring that eaah layout supports multiple screen sizes
  
-The Process
+⚙️The Process
 -----
-Development started with the goal of creating a fun and interactive hub to showcase my projects. At the time, I had participated in only a couple of vanilla JavaScript projects, and this website was the perfect opportunity to learn new libraries like React and Tailwind. The project quickly grew into a place to not only showcase projects, but to also share my story and creative UI style. The UI went through multiple iterations as my skills developed. While I'm still experimenting with different styles, I'm pretty happy with its current direction.
+Development started with the goal of creating a fun and interactive hub to showcase my projects. At the time, I had participated in only a couple of vanilla JavaScript projects, and this website was the perfect opportunity to learn new libraries like React and Tailwind. The project quickly grew into a place to not only showcase projects but to also share my story and creative UI style. The UI went through multiple iterations as my skills developed. While I'm still experimenting with different styles, I'm pretty happy with its current direction.
 
-Running the Project
+🔧Running the Project
 -----
 1. Clone the repository
 2. Install dependencies ``npm install``
@@ -29,14 +29,12 @@ Preview
 -----
 
 <p align="center">
-<img width="1882" height="1022" alt="PortfolioSiteDemo" src="https://github.com/user-attachments/assets/21bd1a6c-e4b0-4826-a771-67142ac1296c" />
-<Br>
+<img width="1882" height="1022" alt="PortfolioSiteDemo" src="https://github.com/user-attachments/assets/21bd1a6c-e4b0-4826-a771-67142ac1296c" /><br>
 <img width="1886" height="1017" alt="PortfolioSiteDemo2" src="https://github.com/user-attachments/assets/60c58a49-31ed-4823-a143-cdc470e290dd" />
-<Br>
+<br>
 <img width="1841" height="1032" alt="PorfolioSiteDemo3" src="https://github.com/user-attachments/assets/490db4b5-2ee4-495c-9cb9-a3cc83172e4f" />
 </p>
-<Br>
-<Br>
+<br>
 - Try it out [here](https://jaydevhq.com/)
 
 Questions or Feedback
