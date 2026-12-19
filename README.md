@@ -29,12 +29,17 @@ Preview
 -----
 
 <p align="center">
-<img width="1882" height="1022" alt="PortfolioSiteDemo" src="https://github.com/user-attachments/assets/21bd1a6c-e4b0-4826-a771-67142ac1296c" /><br/>
-<img width="1886" height="1017" alt="PortfolioSiteDemo2" src="https://github.com/user-attachments/assets/60c58a49-31ed-4823-a143-cdc470e290dd" />
-<br/>
-<img width="1841" height="1032" alt="PorfolioSiteDemo3" src="https://github.com/user-attachments/assets/490db4b5-2ee4-495c-9cb9-a3cc83172e4f" />
+  <img width="1882" height="1022" alt="PortfolioSiteDemo" src="https://github.com/user-attachments/assets/21bd1a6c-e4b0-4826-a771-67142ac1296c" />
 </p>
-<br/>
+
+<p align="center">
+  <img width="1886" height="1017" alt="PortfolioSiteDemo2" src="https://github.com/user-attachments/assets/60c58a49-31ed-4823-a143-cdc470e290dd" />
+</p>
+
+<p align="center">
+  <img width="1841" height="1032" alt="PortfolioSiteDemo3" src="https://github.com/user-attachments/assets/490db4b5-2ee4-495c-9cb9-a3cc83172e4f" />
+</p>
+
 - Try it out [here](https://jaydevhq.com)
 
 Questions or Feedback
