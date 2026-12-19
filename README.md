@@ -1,24 +1,24 @@
 ## Jay-Dev Portfolio
 This portfolio website serves as a central hub for all of my projects, blogs, and future endeavors. It’s also a great opportunity for me to refresh and strengthen my web development skills.
 
-👨‍💻Technologies
+Technologies
 -----
 - React
 - Vite
 - Motion
 - TailwindCSS
   
-✨Features
+Features
 -----
 - Includes Projects, About, and Tech Stack sections, highlighting my growth over the past few years
 - Interactive animations and smooth transitions made possible through Tailwind and Framer Motion 
 - Incorporates a responsive design, ensuring that eaah layout supports multiple screen sizes
  
-⚙️The Process
+The Process
 -----
 Development started with the goal of creating a fun and interactive hub to showcase my projects. At the time, I had participated in only a couple of vanilla JavaScript projects, and this website was the perfect opportunity to learn new libraries like React and Tailwind. The project quickly grew into a place to not only showcase projects but to also share my story and creative UI style. The UI went through multiple iterations as my skills developed. While I'm still experimenting with different styles, I'm pretty happy with its current direction.
 
-🔧Running the Project
+Running the Project
 -----
 1. Clone the repository
 2. Install dependencies ``npm install``
