@@ -1,5 +1,9 @@
-## Jay-Dev Portfolio
+# Jay-Dev Portfolio
 This portfolio website serves as a central hub for all of my projects, blogs, and future endeavors. It’s also a great opportunity for me to refresh and strengthen my web development skills.
+
+Try it out! 
+-----
+https://jaydevhq.com
 
 Technologies
 -----
@@ -11,8 +15,8 @@ Technologies
 Features
 -----
 - Includes Projects, About, and Tech Stack sections, highlighting my growth over the past few years
-- Interactive animations and smooth transitions made possible through Tailwind and Framer Motion 
-- Incorporates a responsive design, ensuring that eaah layout supports multiple screen sizes
+- Interactive animations and smooth transitions made possible through Tailwind and Motion 
+- Incorporates a responsive design, ensuring that each layout supports multiple screen sizes
  
 The Process
 -----
@@ -20,10 +24,10 @@ Development started with the goal of creating a fun and interactive hub to showc
 
 Running the Project
 -----
-1. Clone the repository
-2. Install dependencies ``npm install``
+1. Clone the repository: ``https://github.com/jadon-montgomery/Portfolio-Website.git``
+2. Install dependencies: ``npm install``
 3. Run the development server: ``npm run dev``
-4. Open ``http://localhost:5173/`` on your browser
+4. Open ``http://localhost:5173/`` in your browser
 
 Preview
 -----
@@ -39,10 +43,6 @@ Preview
 <p align="center">
   <img width="1841" height="1032" alt="PortfolioSiteDemo3" src="https://github.com/user-attachments/assets/490db4b5-2ee4-495c-9cb9-a3cc83172e4f" />
 </p>
-
-Try it out 
------
-https://jaydevhq.com
 
 Questions or Feedback
 ----- 
