@@ -63,7 +63,10 @@ const Header = () => {
           />
         </a>
 
-        <button className="lg:hidden w-[15%] m-6" onClick={toggleNavigation}>
+        <button
+          className={`lg:hidden w-[15%] ${isNavOpen ? "right-0 absolute top-4 mr-6" : "mt-6 mb-6 mr-8"}`}
+          onClick={toggleNavigation}
+        >
           <MenuIcon isNavOpen={isNavOpen} />
         </button>
       </div>

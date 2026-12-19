@@ -64,7 +64,7 @@ h1 {
   @apply left-0 top-0 h-full absolute bg-white w-full origin-left transition-transform duration-500 ease-out;
 }
 .about-progress-circle .about-progress-caption {
-  @apply absolute font-primary font-extralight text-[1rem] top-8 text-white;
+  @apply absolute font-primary font-extralight md:text-[1rem]  text-[0.8rem] top-8 text-white;
 }
 
 .about-progress-circle {

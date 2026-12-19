@@ -24,7 +24,7 @@ const MenuIcon = ({ isNavOpen }) => {
         strokeWidth="1.5"
         stroke="currentColor"
         id="close"
-        className={`${isNavOpen ? "" : "hidden"}`}
+        className={`${isNavOpen ? " scale-90" : "hidden"}`}
       >
         <path
           strokeLinecap="round"
