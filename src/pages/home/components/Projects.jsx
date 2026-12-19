@@ -39,7 +39,6 @@ const Projects = () => {
         viewport={{ once: true, amount: 0 }}
         className="mt-24 mb-24 flex items-center justify-center no-scrollbar w-full h-fit md:px-48 sm:px-24 "
       >
-        :
         <div className="w-[70%] md:w-full h-fit flex flex-col  xl:grid xl:grid-cols-2 xl:grid-rows-2 justify-center xl:items-center gap-6 lg:gap-16">
           <ProjectCard
             className="col-span-2"
