@@ -40,7 +40,9 @@ Preview
   <img width="1841" height="1032" alt="PortfolioSiteDemo3" src="https://github.com/user-attachments/assets/490db4b5-2ee4-495c-9cb9-a3cc83172e4f" />
 </p>
 
-- Try it out [here](https://jaydevhq.com)
+Try it out 
+-----
+https://jaydevhq.com
 
 Questions or Feedback
 ----- 
