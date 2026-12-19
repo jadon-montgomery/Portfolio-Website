@@ -21,7 +21,7 @@ const Stack = () => {
       id="stack"
       className="z-10 flex relative overflow-hidden flex-col gap-16 md:gap-0 justify-center items-center"
     >
-      <h1 className="pt-16 text-center md:tracking-wider font-primary sm:text-5xl! w-[16ch] font-extralight! z-1">
+      <h1 className="pt-16 text-center md:tracking-wider font-primary text-4xl! md:text-5xl! w-[16ch] font-extralight! z-1">
         My Tech Stack
       </h1>
       <h1
@@ -38,7 +38,7 @@ const Stack = () => {
         className="z-10"
       >
         <div className="flex justify-center items-center h-fit max-md:[zoom:0.65] md:scale-65 pt-2 pb-24">
-          <div className=" mt-2 mb-16 flex flex-col md:grid md:grid-cols-6 md:grid-rows-2 justify-center items-center h-fit gap-16 xl:gap-32">
+          <div className=" mt-2 mb-16 grid md:grid-cols-6 grid-cols-2 md:grid-rows-2 justify-center items-center h-fit gap-16 xl:gap-32">
             <StackCard
               sourceLink="https://isocpp.org/"
               iconClass={"devicon-cplusplus-plain"}

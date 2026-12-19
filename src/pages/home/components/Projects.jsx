@@ -22,7 +22,7 @@ const Projects = () => {
       id="projects"
       className="relative z-0 flex flex-col h-fit items-center justify-center pt-16"
     >
-      <h1 className="text-white mt-16 text-center xl:text-start font-primary w-[16ch] md:w-fit font-extralight! z-10">
+      <h1 className="text-white text-4xl! md:text-5xl! mt-16 text-center xl:text-start font-primary w-[16ch] md:w-fit font-extralight! z-10">
         What I've been working on lately...
       </h1>
 
@@ -37,9 +37,10 @@ const Projects = () => {
         whileInView={"show"}
         initial="hidden"
         viewport={{ once: true, amount: 0 }}
-        className="mt-24 mb-24 no-scrollbar w-full h-fit md:px-48 sm:px-24 "
+        className="mt-24 mb-24 flex items-center justify-center no-scrollbar w-full h-fit md:px-48 sm:px-24 "
       >
-        <div className="w-full h-fit flex flex-col  xl:grid xl:grid-cols-2 xl:grid-rows-2 justify-center xl:items-center gap-6 lg:gap-16">
+        :
+        <div className="w-[70%] md:w-full h-fit flex flex-col  xl:grid xl:grid-cols-2 xl:grid-rows-2 justify-center xl:items-center gap-6 lg:gap-16">
           <ProjectCard
             className="col-span-2"
             imageSrc="/ProjectRebirth.png"

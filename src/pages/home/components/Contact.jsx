@@ -11,7 +11,7 @@ const Contact = () => {
       <div className="w-[80%] h-[40%] z-1 flex flex-col justify-center gap-6 items-center">
         <div className="w-[30ch] sm:w-[50ch] flex justify-center items-center">
           <div className="flex flex-col justify-center items-center gap-6">
-            <h1 className="text-center md:text-left text-white font-primary">
+            <h1 className="text-4xl! md:text-5xl! text-center md:text-left text-white font-primary">
               Let's connect!
             </h1>
             <p className="text-center">

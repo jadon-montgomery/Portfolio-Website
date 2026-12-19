@@ -95,7 +95,7 @@ const AboutMe = () => {
                 >
                   <h1
                     ref={ref}
-                    className="text-white font-secondary tracking-wider sm:!text-5xl text-center w-[12ch] sm:w-[24ch]"
+                    className="text-white font-secondary tracking-wider text-4xl! md:text-5xl! text-center w-[12ch] sm:w-[24ch]"
                   ></h1>
                 </motion.div>
 
@@ -106,7 +106,7 @@ const AboutMe = () => {
                   viewport={{ once: true, amount: 0 }}
                 >
                   {
-                    <p className="text-start text-[1.3rem] xl:text-[1.1rem]! font-secondary  mt-7 text-white/90 w-[30ch] sm:w-[40ch] lg:w-[50ch] font-light">
+                    <p className="text-center xl:text-start text-[1.2rem] xl:text-[1.1rem]! font-secondary  mt-7 text-white/90 w-[30ch] sm:w-[40ch] lg:w-[50ch] font-light">
                       {aboutMeText[activeSlide]}
                     </p>
                   }

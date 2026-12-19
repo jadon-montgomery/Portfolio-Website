@@ -5,7 +5,7 @@ const AboutMeProgressBar = ({ slides }) => {
   const { activeSlide, setActiveSlide } = useAboutMeContext();
 
   return (
-    <div className="mt-6 flex items-center justify-center w-[70%] h-25">
+    <div className="mt-6 flex items-center justify-center w-[85%] md:w-[70%] h-25">
       <div className="about-progress-track">
         <div
           className="about-progress"
@@ -24,7 +24,7 @@ const AboutMeProgressBar = ({ slides }) => {
               key={index}
               className={`about-progress-circle ${activeSlide === index ? "active" : ""}`}
             >
-              <div className="about-progress-caption w-[20ch] tracking-wider text-center">
+              <div className="about-progress-caption w-[5ch]  md:w-[20ch] tracking-wider text-center">
                 {aboutMeCaptions[index]}
               </div>
             </button>
