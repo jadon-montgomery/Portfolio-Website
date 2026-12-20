@@ -1,5 +1,5 @@
 # Jay-Dev Portfolio
-This portfolio website serves as a central hub for all of my projects, blogs, and future endeavors. It’s also a great opportunity for me to refresh and strengthen my web development skills.
+This website is the central hub for all of my projects, blogs, and future endeavors. I use it as an opportunity for me to refresh and strengthen my web development skills, and I enhance it with new visual styles regularly throughout the year to improve my knowledge of frontend design.
 
 Try it out! 
 -----
