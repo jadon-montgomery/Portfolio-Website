@@ -110,7 +110,7 @@ const Hero = () => {
       {/* Intro overlay: sits above the header (z-50) and nav tracker (z-50); only the terminal (z-70) is above it */}
       <div
         onTransitionEnd={() => isHeaderAnimating && setIsIntroFinished(true)}
-        className={`${isHeaderAnimating ? "opacity-0 absolute pointer-events-none" : "opacity-100 fixed"} ${!isLargeScreen ? "hidden" : ""} z-60 transition duration-3000 bg-black w-screen h-screen`}
+        className={`${isHeaderAnimating ? "opacity-0 absolute pointer-events-none" : "opacity-100 fixed"} ${!isLargeScreen ? "hidden" : ""} z-60 transition duration-2000 bg-black w-screen h-screen`}
       />
 
       <video
