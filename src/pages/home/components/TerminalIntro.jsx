@@ -16,7 +16,7 @@ const TerminalIntro = ({ onIntroComplete, isLargeScreen, isIntroFinished }) => {
       <div className="flex-col flex gap-2 justify-center items-center ">
         <p
           ref={bioScrambleRef}
-          className="  w-[36ch] font-light font-tertiary text-[1.2rem]! text-white  "
+          className="  w-[36ch] font-light font-tertiary tracking-widest text-[1.2rem]! text-white  "
         >
           cout &lt;&lt; "Profile activated."; <br />{" "}
           std::chrono::system_clock::to_time_t(now); cout &lt;&lt; "Switching to

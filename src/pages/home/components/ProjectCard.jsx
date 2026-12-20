@@ -32,7 +32,7 @@ const ProjectCard = ({
           <div className="absolute inset-0 bg-linear-to-tr from-black to-transparent from-10% to-70% hover:bg-home-accent-primary/20 transition opacity-90">
             <div className="flex flex-col justify-end items-start w-full h-full gap-2 pb-8 mx-6">
               <motion.div
-                variants={fadeIn(0.5, "up", 1.2)}
+                variants={fadeIn(0.2, "up", 1.2)}
                 whileInView={"show"}
                 initial="hidden"
                 viewport={{ once: true, amount: 0 }}
@@ -46,7 +46,7 @@ const ProjectCard = ({
               </motion.div>
 
               <motion.div
-                variants={fadeIn(1.5, "right")}
+                variants={fadeIn(0.6, "right")}
                 whileInView={"show"}
                 initial="hidden"
                 viewport={{ once: true, amount: 0 }}

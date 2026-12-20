@@ -38,7 +38,7 @@ const Stack = () => {
         Stack
       </h1>
       <motion.div
-        variants={fadeIn(0.4, "up", 0.6)}
+        variants={fadeIn(0.3, "up", 0.6)}
         whileInView={"show"}
         initial="hidden"
         viewport={{ once: true, amount: 0 }}

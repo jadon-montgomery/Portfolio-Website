@@ -100,7 +100,7 @@ const AboutMe = () => {
                 </motion.div>
 
                 <motion.div
-                  variants={fadeIn(1)}
+                  variants={fadeIn(0.5)}
                   whileInView={"show"}
                   initial="hidden"
                   viewport={{ once: true, amount: 0 }}
