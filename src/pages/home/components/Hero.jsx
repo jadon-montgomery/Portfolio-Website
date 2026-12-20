@@ -8,7 +8,7 @@ import NavigationTracker from "./NavigationTracker";
 import TerminalIntro from "./TerminalIntro";
 import DownloadResumeButton from "./DownloadResumeButton";
 import { useScramble } from "use-scramble";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 
 const Hero = () => {
   const fadeInDelay = 0.3;
@@ -28,6 +28,7 @@ const Hero = () => {
     isLargeScreen && !isIntroPlaying,
   );
   const location = useLocation();
+  const navigate = useNavigate();
   const [shouldLockScroll, setShouldLockScroll] = useState(true);
 
   useEffect(() => {
@@ -42,6 +43,8 @@ const Hero = () => {
   }, [isHeaderAnimating]);
 
   useEffect(() => {
+    if (!isLargeScreen) return;
+
     window.history.scrollRestoration = "manual";
 
     if (location.hash) {
@@ -50,6 +53,31 @@ const Hero = () => {
     }
     window.scrollTo(0, 0);
     if (isLargeScreen) document.body.style.overflow = "hidden";
+  }, []);
+  useEffect(() => {
+    window.addEventListener("scroll", () => {
+      const aboutSectionTop =
+        document.querySelector("#about").getBoundingClientRect().top +
+        window.scrollY;
+      const projectSectionTop =
+        document.querySelector("#projects").getBoundingClientRect().top +
+        window.scrollY;
+      const stackSectionTop =
+        document.querySelector("#stack").getBoundingClientRect().top +
+        window.scrollY;
+
+      if (window.scrollY >= projectSectionTop - navigationOffsetY) {
+        setActiveSection(1);
+        if (window.scrollY >= aboutSectionTop - navigationOffsetY) {
+          setActiveSection(2);
+        }
+        if (window.scrollY >= stackSectionTop - navigationOffsetY) {
+          setActiveSection(3);
+        }
+      } else {
+        setActiveSection(0);
+      }
+    });
   }, []);
 
   const { ref: refSubtitle, replay: replaySubtitle } = useScramble({
@@ -76,29 +104,6 @@ const Hero = () => {
     subtitleCursor++;
   };
 
-  window.addEventListener("scroll", () => {
-    const aboutSectionTop =
-      document.querySelector("#about").getBoundingClientRect().top +
-      window.scrollY;
-    const projectSectionTop =
-      document.querySelector("#projects").getBoundingClientRect().top +
-      window.scrollY;
-    const stackSectionTop =
-      document.querySelector("#stack").getBoundingClientRect().top +
-      window.scrollY;
-
-    if (window.scrollY >= projectSectionTop - navigationOffsetY) {
-      setActiveSection(1);
-      if (window.scrollY >= aboutSectionTop - navigationOffsetY) {
-        setActiveSection(2);
-      }
-      if (window.scrollY >= stackSectionTop - navigationOffsetY) {
-        setActiveSection(3);
-      }
-    } else {
-      setActiveSection(0);
-    }
-  });
   return (
     <div className="relative overflow-hidden">
       <NavigationTracker activeIndex={activeSection} />

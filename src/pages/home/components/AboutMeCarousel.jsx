@@ -1,9 +1,9 @@
 import { BsArrowLeftCircleFill, BsArrowRightCircleFill } from "react-icons/bs";
 import { useEffect, useState, useRef } from "react";
-import { fadeIn } from "../../../animationVariants";
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import { useAboutMeContext } from "./AboutMeContext";
 const AboutMeCarousel = ({ slides }) => {
+  const [transitionDirection, setTransitionDirection] = useState("right");
   const {
     nextSlide,
     prevSlide,
@@ -12,52 +12,70 @@ const AboutMeCarousel = ({ slides }) => {
     previousSlide,
     setPreviousSlide,
   } = useAboutMeContext();
+
+  const goPrev = () => {
+    setTransitionDirection("left");
+    prevSlide();
+  };
+
+  const goNext = () => {
+    setTransitionDirection("right");
+    nextSlide();
+  };
+
+  const slideVariants = {
+    enter: (direction) => ({ x: direction === "right" ? 80 : -80, opacity: 0 }),
+    center: { x: 0, opacity: 1 },
+    exit: (direction) => ({ x: direction === "right" ? -80 : 80, opacity: 0 }),
+  };
+
   return (
     <div className="relative scale-[80%] xl:scale-[100%] overflow-hidden flex items-center w-[36rem] h-96 hover:drop-shadow-sm transition hover:scale-[100.8%]">
       <BsArrowLeftCircleFill
         className="carousel-arrow carousel-arrow-left cursor-pointer z-20"
-        onClick={prevSlide}
+        onClick={goPrev}
       />
 
-      {slides.map((slide, id) => {
-        return (
-          <motion.div
-            key={id}
-            variants={fadeIn(
-              0,
-              previousSlide < activeSlide ? "right" : "left",
-              0.5,
-            )}
-            initial="hidden"
-            animate={activeSlide === id ? "show" : "hidden"}
-            viewport={{ once: true, amount: 0.8 }}
-            className={`${activeSlide === id ? "" : "hidden"} z-10  h-full w-full`}
-            onClick={nextSlide}
-          >
-            <img
-              src={slide.src}
-              alt={slide.alt}
-              className={`w-full h-full object-cover rounded-2xl `}
-            />
-          </motion.div>
-        );
-      })}
+      {/*AnimatePresence custom is for exiting */}
+      <AnimatePresence initial={false} custom={transitionDirection}>
+        <motion.div
+          key={activeSlide}
+          variants={slideVariants}
+          //motion.div custom is for entering
+          custom={transitionDirection}
+          initial="enter"
+          animate="center"
+          exit="exit"
+          viewport={{ once: true, amount: 0.8 }}
+          className={`absolute inset-0 z-10`}
+          onClick={goNext}
+          transition={{ duration: 0.3, ease: "easeInOut" }}
+        >
+          <img
+            src={slides[activeSlide].src}
+            alt={slides[activeSlide].alt}
+            className={`w-full h-full object-cover rounded-2xl `}
+          />
+        </motion.div>
+      </AnimatePresence>
+
       <BsArrowRightCircleFill
         className="carousel-arrow carousel-arrow-right cursor-pointer z-20"
-        onClick={nextSlide}
+        onClick={goNext}
       />
 
+      {/*UNUSED*/}
       {/* <span className="carousel-indicators">
         {slides.map((_, index) => {
           return (
             <button
-              key={index}
-              onClick={null}
-              className={`carousel-indicator z-20 transition ${activeSlide === index ? "scale-[120%] bg-home-accent-primary!" : ""}`}
+            key={index}
+            onClick={null}
+            className={`carousel-indicator z-20 transition ${activeSlide === index ? "scale-[120%] bg-home-accent-primary!" : ""}`}
             ></button>
-          );
-        })}
-      </span> */}
+            );
+            })}
+            </span> */}
     </div>
   );
 };

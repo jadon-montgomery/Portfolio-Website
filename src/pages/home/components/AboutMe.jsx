@@ -42,7 +42,7 @@ const AboutMe = () => {
       setActiveSlide(activeSlide - 1);
     } else {
       setPreviousSlide(activeSlide);
-      setActiveSlide(0);
+      setActiveSlide(slides.length - 1);
       setBioText(aboutMeCaptions[activeSlide]);
     }
   }
