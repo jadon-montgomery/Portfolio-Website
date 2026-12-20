@@ -1,24 +1,25 @@
-import React from "react";
+import React, { useRef, useEffect } from "react";
 import StackCard from "./StackCard";
-import { motion } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import { fadeIn } from "../../../animationVariants";
 
 const Stack = () => {
   const [hideStackHeading, setHideStackHeading] = React.useState(true);
+  const sectionRef = useRef(null);
+  const isInView = useInView(sectionRef);
 
-  window.addEventListener("scroll", () => {
-    const isPastScrollThreshold = window.scrollY >= 2000;
-    if (isPastScrollThreshold) {
-      setHideStackHeading(false);
-    } else {
+  useEffect(() => {
+    if (!isInView) {
       setHideStackHeading(true);
+    } else {
+      setHideStackHeading(false);
     }
+  }, [isInView]);
 
-    // console.log(window.scrollY, isPastScrollThreshold);
-  });
   return (
     <div
       id="stack"
+      ref={sectionRef}
       className="z-10 flex relative overflow-hidden flex-col gap-16 md:gap-0 justify-center items-center"
     >
       <h1 className="pt-16 text-center md:tracking-wider font-primary text-4xl! md:text-5xl! w-[16ch] font-extralight! z-1">

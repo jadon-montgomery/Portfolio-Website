@@ -1,24 +1,25 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import Section from "../../../components/Section";
 import ProjectCard from "./ProjectCard";
 import { motion } from "framer-motion";
 import { fadeIn } from "../../../animationVariants";
-import { div } from "framer-motion/client";
+import { useInView } from "framer-motion";
 
 const Projects = () => {
   const [hideProjectsHeading, setHideProjectsHeading] = React.useState(false);
-
-  window.addEventListener("scroll", () => {
-    const isPastScrollThreshold = window.scrollY >= 2000;
-    if (isPastScrollThreshold) {
-      console.log("HIDE");
+  const sectionRef = useRef(null);
+  const isInView = useInView(sectionRef);
+  useEffect(() => {
+    if (!isInView) {
       setHideProjectsHeading(true);
     } else {
       setHideProjectsHeading(false);
     }
-  });
+  }, [isInView]);
+
   return (
     <div
+      ref={sectionRef}
       id="projects"
       className="relative z-0 flex flex-col h-fit items-center justify-center pt-16"
     >

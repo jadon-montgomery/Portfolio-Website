@@ -3,16 +3,6 @@ import { motion } from "framer-motion";
 import { useScramble } from "use-scramble";
 
 const TerminalIntro = ({ onIntroComplete, isLargeScreen, isIntroFinished }) => {
-  const [shouldLockScroll, setShouldLockScroll] = useState(true);
-  useEffect(() => {
-    if (shouldLockScroll && isLargeScreen) {
-      console.log("STARTED");
-      document.documentElement.scrollTop = 0;
-      document.body.scrollTop = 0;
-      document.body.style.overflow = "hidden";
-      setShouldLockScroll(false);
-    }
-  }, [shouldLockScroll, isLargeScreen]);
   const { ref: bioScrambleRef, replay: replayBioScramble } = useScramble({
     onAnimationEnd: onIntroComplete,
     overflow: false,

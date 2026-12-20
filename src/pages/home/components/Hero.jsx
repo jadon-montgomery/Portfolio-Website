@@ -8,27 +8,49 @@ import NavigationTracker from "./NavigationTracker";
 import TerminalIntro from "./TerminalIntro";
 import DownloadResumeButton from "./DownloadResumeButton";
 import { useScramble } from "use-scramble";
+import { useLocation } from "react-router-dom";
 
 const Hero = () => {
   const fadeInDelay = 0.3;
+  let subtitleCursor = 0;
   const fadeInModerateDelay = 1.5;
   const [activeSection, setActiveSection] = useState(0);
   const navigationOffsetY = 600;
   const [subtitleText, setSubtitleText] = useState("");
-  const [isLargeScreen, setIsLargeScreen] = useState(false);
-
   const subtitleList = ["Full-Stack Developer", "Content Creator"];
-  const [isAnimating, setIsAnimating] = useState(false);
-  const [isIntroFinished, setIsIntroFinished] = useState(false);
-  let subtitleCursor = 0;
+
+  //Intro Animation Control
+  const [isHeaderAnimating, setIsHeaderAnimating] = useState(false);
+  const [isLargeScreen, setIsLargeScreen] = useState(window.innerWidth >= 1024);
+  const [isIntroPlaying, setIsIntroPlaying] = useState(true);
+  const [showHeading, setShowHeading] = useState(true);
+  const [isIntroFinished, setIsIntroFinished] = useState(
+    isLargeScreen && !isIntroPlaying,
+  );
+  const location = useLocation();
+  const [shouldLockScroll, setShouldLockScroll] = useState(true);
 
   useEffect(() => {
-    setIsLargeScreen(window.innerWidth >= 1024);
-
-    if (!(window.innerWidth >= 1024)) {
-      setIsAnimating(true);
+    if (isIntroFinished) {
+      setShouldLockScroll(false);
+      document.body.style.overflow = "";
     }
-  });
+  }, [isIntroFinished]);
+
+  useEffect(() => {
+    setShowHeading(isHeaderAnimating || !isLargeScreen);
+  }, [isHeaderAnimating]);
+
+  useEffect(() => {
+    window.history.scrollRestoration = "manual";
+
+    if (location.hash) {
+      //Brings user back to "/" (home)
+      navigate(location.pathname, { replace: true });
+    }
+    window.scrollTo(0, 0);
+    if (isLargeScreen) document.body.style.overflow = "hidden";
+  }, []);
 
   const { ref: refSubtitle, replay: replaySubtitle } = useScramble({
     playOnMount: false,
@@ -37,9 +59,6 @@ const Hero = () => {
     speed: 0.5,
     step: 1,
   });
-  const beginIntroAnimation = () => {
-    setIsAnimating(true);
-  };
 
   const enableSubtitle = () => {
     playSubtitle();
@@ -57,7 +76,7 @@ const Hero = () => {
     subtitleCursor++;
   };
 
-  window.addEventListener("wheel", () => {
+  window.addEventListener("scroll", () => {
     const aboutSectionTop =
       document.querySelector("#about").getBoundingClientRect().top +
       window.scrollY;
@@ -85,8 +104,8 @@ const Hero = () => {
       <NavigationTracker activeIndex={activeSection} />
       {/* Intro overlay: sits above the header (z-50) and nav tracker (z-50); only the terminal (z-70) is above it */}
       <div
-        onTransitionEnd={() => isAnimating && setIsIntroFinished(true)}
-        className={`${isAnimating ? "opacity-0 absolute pointer-events-none" : "opacity-100 fixed"} ${!isLargeScreen ? "hidden" : ""} z-60 transition duration-3000 bg-black w-screen h-screen`}
+        onTransitionEnd={() => isHeaderAnimating && setIsIntroFinished(true)}
+        className={`${isHeaderAnimating ? "opacity-0 absolute pointer-events-none" : "opacity-100 fixed"} ${!isLargeScreen ? "hidden" : ""} z-60 transition duration-3000 bg-black w-screen h-screen`}
       />
 
       <video
@@ -101,10 +120,12 @@ const Hero = () => {
 
       {/* No z-index here on purpose: a z-index would trap the terminal below the intro overlay */}
       <div className="flex relative flex-col justify-center items-center">
-        <Section className=" flex justify-center items-center w-screen h-screen">
+        <Section className=" flex justify-center relative items-center w-screen h-screen">
           <div className="justify-center absolute bottom-0 mb-12 flex w-full h-full  lg:h-2/12 items-center">
             <TerminalIntro
-              onIntroComplete={beginIntroAnimation}
+              onIntroComplete={() => {
+                setIsHeaderAnimating(true);
+              }}
               isLargeScreen={isLargeScreen}
               isIntroFinished={isIntroFinished}
             />
@@ -114,10 +135,10 @@ const Hero = () => {
                 <motion.div
                   variants={fadeIn(fadeInModerateDelay, "up")}
                   initial="hidden"
-                  whileInView={isAnimating || !isLargeScreen ? "show" : ""}
+                  whileInView={showHeading ? "show" : ""}
                   viewport={{ once: true, amount: 0.5 }}
                   onAnimationStart={() => {
-                    if (isAnimating && isLargeScreen) {
+                    if (isHeaderAnimating && isLargeScreen) {
                       document.body.style.overflow = "";
                       enableSubtitle();
                     }
@@ -143,7 +164,7 @@ const Hero = () => {
 
                 <motion.div
                   variants={fadeIn(fadeInModerateDelay + 2, "up")}
-                  whileInView={isAnimating || !isLargeScreen ? "show" : ""}
+                  whileInView={showHeading ? "show" : ""}
                   initial="hidden"
                   viewport={{ once: true }}
                 >
