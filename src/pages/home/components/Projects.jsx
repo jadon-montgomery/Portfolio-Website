@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Section from "../../../components/Section";
 import ProjectCard from "./ProjectCard";
 import { motion } from "framer-motion";
@@ -6,11 +6,18 @@ import { fadeIn } from "../../../animationVariants";
 import { useInView } from "framer-motion";
 
 const Projects = () => {
-  const [hideProjectsHeading, setHideProjectsHeading] = React.useState(false);
+  const [hideProjectsHeading, setHideProjectsHeading] = useState(false);
   const sectionRef = useRef(null);
   const isInView = useInView(sectionRef);
+  const [isSmallScreen, setIsSmallScreen] = useState( window.innerWidth < 1024);
+
   useEffect(() => {
-    if (!isInView) {
+    if (window.innerWidth < 1024) setIsSmallScreen(true);
+    else setIsSmallScreen(false);
+  }, [window.innerWidth]);
+
+  useEffect(() => {
+    if (!isInView || isSmallScreen) {
       setHideProjectsHeading(true);
     } else {
       setHideProjectsHeading(false);

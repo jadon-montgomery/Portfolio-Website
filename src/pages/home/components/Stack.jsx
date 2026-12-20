@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from "react";
+import React, { useRef, useEffect, useState } from "react";
 import StackCard from "./StackCard";
 import { motion, useInView } from "framer-motion";
 import { fadeIn } from "../../../animationVariants";
@@ -7,9 +7,15 @@ const Stack = () => {
   const [hideStackHeading, setHideStackHeading] = React.useState(true);
   const sectionRef = useRef(null);
   const isInView = useInView(sectionRef);
+  const [isSmallScreen, setIsSmallScreen] = useState(window.innerWidth < 1024);
 
   useEffect(() => {
-    if (!isInView) {
+    if (window.innerWidth < 1024) setIsSmallScreen(true);
+    else setIsSmallScreen(false);
+  }, [window.innerWidth]);
+
+  useEffect(() => {
+    if (!isInView || isSmallScreen) {
       setHideStackHeading(true);
     } else {
       setHideStackHeading(false);
